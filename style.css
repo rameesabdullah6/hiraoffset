@@ -1,0 +1,249 @@
+.kfc {
+  display: flex;
+  justify-content: space-between;
+  background-color: rgb(2, 2, 75);
+  align-items: center;
+  height: 50pt;
+}
+
+.taskbr {
+
+  font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+  padding-left: 30pt;
+  word-spacing: 30pt;
+  text-transform: uppercase;
+  font-size: 15pt;
+  color: aliceblue;
+  margin-right: 30pt;
+  text-shadow: aqua;
+
+}
+
+a {
+  text-decoration: none;
+  color: aliceblue;
+}
+
+.hira {
+  color: blue;
+}
+
+.name {
+  text-transform: uppercase;
+  margin-left: 30pt;
+  color: rgb(255, 0, 0);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+
+.dis {
+  display: flex;
+  justify-content: space-between;
+  align-items: start;
+
+}
+
+.about {
+  font-size: 30pt;
+  color: rgb(0, 0, 0);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.bottom {
+  display: flex;
+  justify-content: space-around;
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  text-transform: uppercase;
+  color: rgb(255, 255, 255);
+  background-color: rgb(2, 2, 75);
+  height: 40pt;
+  align-items: center;
+
+}
+
+.animated-text {
+  position: relative;
+  font-size: 30px;
+  animation-name: moveText;
+  animation-duration: 3s;
+  animation-iteration-count: infinite;
+  text-transform: uppercase;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+@keyframes moveText {
+  0% {
+    color: red;
+    left: 0px;
+  }
+
+  50% {
+    color: blue;
+    left: 100px;
+  }
+
+  100% {
+    color: green;
+    left: 0px;
+  }
+}
+
+.servicetopic {
+  font-size: 18pt;
+  color: rgb(2, 2, 75);
+  font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+  background-color: bisque;
+  
+
+}
+
+.what {
+  font-size: 20pt;
+  color: rgb(0, 0, 0);
+}
+
+.animated-servicetext {
+  position: relative;
+  font-size: 20px;
+  animation-name: moveText;
+  animation-duration: 3s;
+  animation-iteration-count: infinite;
+  text-transform: uppercase;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+
+}
+
+@keyframes moveText {
+  0% {
+    color: rgb(255, 0, 247);
+    left: 0px;
+  }
+
+  50% {
+    color: rgb(255, 255, 0);
+    left: 100px;
+  }
+
+  100% {
+    color: rgb(0, 221, 255);
+    left: 0px;
+  }
+}
+
+.sevivebott {
+  font-size: 20pt;
+  font-family: fantasy;
+}
+ .new{
+  display: flex;
+justify-content: space-between;
+
+ } 
+ .cer{
+  font-size: 15pt;
+  font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+ }
+ .aboot{
+  font-size: 30pt;
+  font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+margin-left: 35%;
+ }
+ .b {
+  font-size: 20pt;
+  text-align: center;
+ }
+ .CEN {
+  font-size: 25PT;
+  font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+  background-color: antiquewhite;
+ }
+ .cento {
+  font-size: 15pt;
+ }
+ .TBL {
+  padding: 10;
+  box-shadow: inset;
+ }
+ .log {
+  align-items: center;
+  align-content: center;
+ }
+ .regbt{
+  font-size: 30pt;
+  margin-left: 43%;
+  text-transform: uppercase;
+  font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+  color: black;
+  
+ }
+ .rb .rig a {
+  color: black;
+  font-size: 20pt;
+  text-transform: uppercase;
+  font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+  color: black;
+ }
+ .rb {
+  display: flex;
+  justify-content: space-around;
+ }
+ .regbg {
+  background-color: rgb(2, 2, 75);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+ }
+ .disc {
+  width: 300px;
+  background-color: blueviolet;
+  color: rgb(0, 96, 181);
+ }
+ .dis .input-box{
+  width: 100%;
+  height: 30px;
+  margin: 30px;
+ }
+ .input-box  input {
+  width: 100%;
+  height: 100%;
+  border: none;
+  outline: none;
+  border: 2px solid rgb(255, 255, 255);
+  border-radius: 30px;
+  color: rgb(0, 0, 0);
+  
+ }
+ .input-box  input::placeholder{
+  color: rgb(0, 0, 0);
+  padding: 20px 40px 20px 20px;
+  font-family: Arial, Helvetica, sans-serif;
+  text-transform: uppercase;
+  mask-type: alpha;
+ }
+ .input-box  textarea {
+width: 100%;
+  height: 100%;
+  border: none;
+  outline: none;
+  border: 2px solid rgb(60, 49, 49);
+  border-radius: 40px;
+  
+ }
+ .input-box  textarea::placeholder{
+  color: rgb(0, 0, 0);
+  margin-right: 30pt;
+ }
+ .dis .btn {
+  width: 100%;
+  height: 45px;
+ background-color: rgb(248, 0, 0);
+ border-radius: 45px;
+ outline: none;
+ border: none;
+ }
+.betton{
+height:20%px;
+width: 100px;
+ }
+ 
